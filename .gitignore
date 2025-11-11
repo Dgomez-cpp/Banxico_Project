@@ -1,0 +1,13 @@
+# Ignorar dependencias
+**/node_modules
+
+# Archivos de Astro
+front/dist
+front/.astro
+
+# Archivos de entorno
+.env
+*.env
+
+# Archivos del sistema
+.DS_Store
